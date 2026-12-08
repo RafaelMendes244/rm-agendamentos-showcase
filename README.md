@@ -1,9 +1,9 @@
 # RM Agendamentos
 
-Sistema de agendamento online que fiz para barbearia, salão e clínica.
+Sistema de agendamento online para barbearia, salão e clínica.
 
-O cliente abre o link, escolhe o horário e marca. Sem precisar chamar no WhatsApp e esperar alguém responder para confirmar.
+O cliente abre o link, escolhe o horário e marca, sem precisar chamar no WhatsApp e esperar resposta.
 
 Site: https://rmagendamentos.com.br
 
-O código fica privado porque é produto que eu vendo. Este repositório é só a vitrine dele.
+O código não está neste repositório porque é um produto da RM SOFT.
